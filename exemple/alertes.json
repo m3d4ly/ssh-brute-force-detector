@@ -1,0 +1,146 @@
+[
+  {
+    "severity": "HIGH",
+    "rule": "Force brute",
+    "ip": "5.36.59.76",
+    "count": 6,
+    "start": "2024-12-10 07:13:43",
+    "end": "2024-12-10 07:13:56",
+    "description": "Seuil d’échecs franchi dans la fenêtre."
+  },
+  {
+    "severity": "HIGH",
+    "rule": "Force brute",
+    "ip": "112.95.230.3",
+    "count": 5,
+    "start": "2024-12-10 07:27:52",
+    "end": "2024-12-10 07:28:03",
+    "description": "Seuil d’échecs franchi dans la fenêtre."
+  },
+  {
+    "severity": "HIGH",
+    "rule": "Force brute",
+    "ip": "123.235.32.19",
+    "count": 5,
+    "start": "2024-12-10 07:32:27",
+    "end": "2024-12-10 07:34:10",
+    "description": "Seuil d’échecs franchi dans la fenêtre."
+  },
+  {
+    "severity": "HIGH",
+    "rule": "Force brute",
+    "ip": "5.188.10.180",
+    "count": 5,
+    "start": "2024-12-10 08:24:45",
+    "end": "2024-12-10 08:25:15",
+    "description": "Seuil d’échecs franchi dans la fenêtre."
+  },
+  {
+    "severity": "HIGH",
+    "rule": "Force brute",
+    "ip": "106.5.5.195",
+    "count": 6,
+    "start": "2024-12-10 08:39:49",
+    "end": "2024-12-10 08:39:59",
+    "description": "Seuil d’échecs franchi dans la fenêtre."
+  },
+  {
+    "severity": "HIGH",
+    "rule": "Force brute",
+    "ip": "185.190.58.151",
+    "count": 5,
+    "start": "2024-12-10 09:07:58",
+    "end": "2024-12-10 09:09:42",
+    "description": "Seuil d’échecs franchi dans la fenêtre."
+  },
+  {
+    "severity": "HIGH",
+    "rule": "Force brute",
+    "ip": "103.99.0.122",
+    "count": 5,
+    "start": "2024-12-10 09:11:21",
+    "end": "2024-12-10 09:11:34",
+    "description": "Seuil d’échecs franchi dans la fenêtre."
+  },
+  {
+    "severity": "HIGH",
+    "rule": "Force brute",
+    "ip": "187.141.143.180",
+    "count": 5,
+    "start": "2024-12-10 09:12:48",
+    "end": "2024-12-10 09:13:10",
+    "description": "Seuil d’échecs franchi dans la fenêtre."
+  },
+  {
+    "severity": "HIGH",
+    "rule": "Force brute",
+    "ip": "60.2.12.12",
+    "count": 5,
+    "start": "2024-12-10 10:04:54",
+    "end": "2024-12-10 10:05:22",
+    "description": "Seuil d’échecs franchi dans la fenêtre."
+  },
+  {
+    "severity": "HIGH",
+    "rule": "Force brute",
+    "ip": "119.4.203.64",
+    "count": 5,
+    "start": "2024-12-10 10:14:01",
+    "end": "2024-12-10 10:14:10",
+    "description": "Seuil d’échecs franchi dans la fenêtre."
+  },
+  {
+    "severity": "HIGH",
+    "rule": "Force brute",
+    "ip": "183.62.140.253",
+    "count": 5,
+    "start": "2024-12-10 10:54:29",
+    "end": "2024-12-10 10:54:37",
+    "description": "Seuil d’échecs franchi dans la fenêtre."
+  },
+  {
+    "severity": "HIGH",
+    "rule": "Force brute",
+    "ip": "103.99.0.122",
+    "count": 5,
+    "start": "2024-12-10 11:03:39",
+    "end": "2024-12-10 11:03:56",
+    "description": "Seuil d’échecs franchi dans la fenêtre."
+  },
+  {
+    "severity": "MEDIUM",
+    "rule": "Énumération",
+    "ip": "5.188.10.180",
+    "count": 16,
+    "start": "2024-12-10 08:24:45",
+    "end": "2024-12-10 08:26:12",
+    "description": "5 comptes distincts en échec."
+  },
+  {
+    "severity": "MEDIUM",
+    "rule": "Énumération",
+    "ip": "103.99.0.122",
+    "count": 5,
+    "start": "2024-12-10 09:11:21",
+    "end": "2024-12-10 09:11:34",
+    "description": "5 comptes distincts en échec."
+  },
+  {
+    "severity": "MEDIUM",
+    "rule": "Énumération",
+    "ip": "187.141.143.180",
+    "count": 50,
+    "start": "2024-12-10 09:12:48",
+    "end": "2024-12-10 09:17:12",
+    "description": "5 comptes distincts en échec."
+  },
+  {
+    "severity": "MEDIUM",
+    "rule": "Énumération",
+    "ip": "183.62.140.253",
+    "count": 37,
+    "start": "2024-12-10 10:54:29",
+    "end": "2024-12-10 10:55:43",
+    "description": "5 comptes distincts en échec."
+  }
+]
